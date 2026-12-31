@@ -16,6 +16,9 @@ A launch film is iterated, not delivered. The worked example went through nine f
 - "Janky": look for frame-level causes. Stalls, pops, mis-seeks and word-level typing all read as jank. Pull real frame timestamps and frames around the moment before changing timing.
 - "Static" or "boring": add product motion (an incremental reveal, a small camera drift, the app's own animation), not more camera moves.
 - "Too fast, moving around too much": count camera keys per second and hold still on the area being demoed.
+- "Too fast", about one export: compare it with the approved cut before changing anything (`scripts/delivery/compare_cuts.py`). If the timing matches, the cause is the pacing itself or a smaller picture (`recuts.md`, Adding a ratio later). Name the quickest beats with timestamps and what slowing each one costs.
+- "I see no difference": measure what changed. Easing and fades are easy to miss; typing speed, holds and cut lengths are what people notice.
+- "Boring", after a slowdown: speed up the repeated steps and keep the holds on results (`motion-craft.md`, Pace).
 - "Lost the elegance": compare the frames with the last approved version side by side; usually it is busier layouts, more text or lone objects.
 - "Not that peak": go back to the references and measure what is different. Don't polish blindly.
 - Praise is information too. Keep what was praised ("I like the confetti") and change only what was asked.

@@ -134,6 +134,8 @@ Stills, sketches and short test clips are fine before sign-off. **Gate: no full 
 
 `references/delivery.md` and `references/review-loop.md`: the formats the brief and branch need, a master plus light copies; probe every file, check its duration against the approved timeline, sample its frames; parse feedback into numbered asks and close each one; storyboard again before the next render.
 
+**Changing a finished film** (new pacing, another ratio or language, a newer app): load `references/recuts.md` first. It protects what was approved.
+
 ---
 
 ## Always (every style, every branch)
@@ -157,6 +159,7 @@ These came from one owner's feedback on one high-fidelity film. Start from them;
 | Default | Where it came from | Override when |
 |---|---|---|
 | Calm camera: move, then hold; at most one move per 1–2 s | "too fast and moving around too much" | a kinetic style whose references measure faster |
+| Repeated taps quick, readable typing, still results | an 83 s cut felt rushed and an evenly slowed 120 s one "a bit boring"; the final cut is 95 s | the references measure one even rhythm |
 | Zoom only on the click that matters | "you can zoom at the button we are clicking" | the crop follows a speaker or cursor throughout (presenter, screen recording) |
 | About two-thirds of a phone while demoing | "take like 2/3 of the phone, not just 1/2" | store previews (native full screen), browser or desktop products, a deliberate whole-device beat |
 | Text cards 1–2 lines, alone on their ground | "stricking and clearly visible text, 1-2 lines" | editorial films where type carries the story |
@@ -177,6 +180,7 @@ These came from one owner's feedback on one high-fidelity film. Start from them;
 - `$SKILL/scripts/research/`: discovery, download, per-film analysis, the corpus pipeline and report, strips.
 - `$SKILL/scripts/capture/`: iOS Simulator (`ios_sim_record.py`) and Android (`android_record.py`, untested on a live emulator) recording with timestamped actions, letter-level and keyboard-layout typing, web screencast, VFR to CFR, a stall finder.
 - `$SKILL/scripts/sound/`: the SFX catalogue and fetch notes, and a cue-sheet mixer with music-hit alignment and a loudness target.
+- `$SKILL/scripts/delivery/`: `compare_cuts.py`, which checks that two exports of one edit run on the same timing.
 - `$SKILL/library/`: every film studied for the worked example, with links, style tags, and measurements where they survived; `library/research/` holds the distilled research (findings, technique cards, directions, research boards with frames, the teaser study).
 - `$SKILL/examples/kallo-launch-film/`: the worked example, everything made for Kallo: films, storyboards, iterations with the owner's feedback, cue sheets.
 

@@ -37,6 +37,7 @@ Run both on every version before sending. Each item is checkable.
 - [ ] Every UI pixel is from a recording or screenshot of the real build, not re-implemented.
 - [ ] Every number on screen came from a real run of the product.
 - [ ] No leaked dev state: debug banners, wrong clock, test names, error toasts.
+- [ ] Every screen matches the current build, on every platform shown.
 - [ ] The product's fonts, colours and voice throughout, or the approved provisional system, unless the owner chose a concept that changes them.
 - [ ] Claims to avoid (from the brief) are absent from the film and the post copy.
 
@@ -57,6 +58,7 @@ Run both on every version before sending. Each item is checkable.
 - [ ] Every file probed: resolution, fps, duration, audio stream. Each meets the destination's spec (store previews: `branches.md`).
 - [ ] The delivered duration equals the approved timeline; no seconds lost to a short mix.
 - [ ] 4–6 frames sampled from each final file and looked at.
+- [ ] Every ratio framed on its own stills, and its timing checked against the approved cut (`compare_cuts.py`).
 - [ ] Light copies made; file names say the cut and the ratio.
 - [ ] Caption credits ready for any openly licensed imagery; music licence recorded.
 
@@ -83,6 +85,7 @@ Start from the defaults in `SKILL.md` ("Defaults from the worked example") and k
 - [ ] At most two status or loading words per analysis shown. Count them from frames.
 - [ ] Something changes every 2–3 s.
 - [ ] Text cards hold about 2 s; a reveal holds about 1 s before the next move.
+- [ ] Sentences the viewer must read type at 23–30 characters/s; repeated taps are quick, results hold.
 - [ ] Demo, text and logo shares and cut rate measured with the research pipeline, and compared with the research medians.
 - [ ] A sound on every visible event; none on events off screen.
 - [ ] The music's structure serves the story: a drop or silence before the key moment, the hit on the name.

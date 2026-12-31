@@ -32,6 +32,14 @@ Record long, cut in the edit. A take can be 2 minutes for 4 seconds of film.
 - After the take, delete test data through the app's own UI (that exercises the real delete path), then verify in the database.
 - Re-record pattern: if a take needs an empty day that already has meals, move those rows aside temporarily, record, then move them back.
 
+## The build and the pixels
+
+- **Shoot the current build.** Pull the latest release branch, then compare every screen the film shows with the running app. Do it again before any re-cut (`recuts.md`).
+- **Match the app's appearance to the scene.** If the film's light moves from morning to night, record the evening scenes with the device in dark mode. The worked example's October film kept a light UI in a night-time room, and the owner had the evening re-recorded.
+- **Capture at least as many pixels as the shot shows.** Multiply the component's size in the frame by the closest zoom; the capture must be at least that wide. Four feature demos built from 480×600 previews came out soft. Recapturing the components at 8 times their layout size fixed them.
+- **Keep one scale for width and height.** A typing field drawn 10% too wide made the whole film look stretched. Compare the component's width-to-height ratio with the capture's.
+- **Rendering the app's own components counts as real UI** (a widget test or a component story at a high pixel ratio, with staged data). Redrawing them by hand does not: hand-built meal cards were spotted at once by their spacing.
+
 ## Record the original state, restore at delivery
 
 Capture changes things that belong to the owner. In the worked example these stayed changed until sign-off: the film account's language and country (vi and Vietnam; they were en and US), the simulator's keyboards (Vietnamese Telex only; it had English and Vietnamese) with autocorrect, auto-capitalisation, spelling and smart punctuation off, one saved test meal, and a dev backend and debug build still running. Before the first change, write each original value down in `film/capture-state.md`. At delivery, put each one back and check it.

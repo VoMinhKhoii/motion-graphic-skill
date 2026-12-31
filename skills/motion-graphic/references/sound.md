@@ -20,6 +20,8 @@ One sound per visible event, quiet enough to feel and loud enough to read on a p
 | The name / wordmark | Sub drop or the music's hit, never both | −9 dB |
 | Confetti / celebration | Happy pop | −10 dB |
 
+A click belongs on the first frame of the press ripple. Whenever timing changes, re-time the cues with the picture (`recuts.md`, Changing the pace) and check every tap on the encoded file. After the December re-pace, mismatched clicks were the owner's next note.
+
 Trim each SFX to its onset so the hit lands on its frame. `scripts/sound/sfx_mix.py` does it (onset = first sample above 8% of peak, minus 4 ms).
 
 Sources: royalty-free libraries with commercial licences (Mixkit, Pixabay, or a paid library). Keep the files local; their licences usually forbid redistributing them as files. `scripts/sound/sfx_catalog.md` lists the 29 sounds used in the worked example by name and role.

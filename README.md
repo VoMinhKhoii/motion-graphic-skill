@@ -46,6 +46,7 @@ skills/motion-graphic/
     sound.md               SFX vocabulary, picking music, syncing hits to picture, loudness
     delivery.md            formats, safe zones, masters, checks, sharing
     review-loop.md         reading feedback, verifying, iterating
+    recuts.md              changing a finished film: pace, ratios, languages, a newer app
     teaser.md              pre-launch teasers and the reveal ladder
   library/                 every reference we studied: links, measurements, style tags
     launch-films.csv       125 launch films (OpenAI, Claude, xAI, Manus)
@@ -64,6 +65,7 @@ skills/motion-graphic/
     capture/               iOS Simulator and Android recording, letter-level typing,
                            web screencast, VFR→CFR, a stall finder
     sound/                 SFX catalogue, cue-sheet mixer with music-hit alignment and loudness
+    delivery/              check that two exports of one edit run on the same timing
   templates/remotion-starter/   runnable Remotion project: spring camera, segment-cut
                                 recordings, iphone/android/browser devices, pointer, cut-outs,
                                 typing, worlds, 9:16 safe band, end card, render scripts
@@ -111,7 +113,7 @@ The skill checks these in its first step and works around what is missing.
 `skills/motion-graphic/examples/kallo-launch-film/` follows one real run for Kallo, a text-first nutrition-tracking app on iOS and web:
 - **Research:** 125 launch films from OpenAI, Anthropic, xAI and Manus, 85 kept, 92 technique cards, 10 directions, a 298-transition study. The research is not about Kallo, so it lives in `skills/motion-graphic/library/research/`; the example keeps what was made for Kallo.
 - **Concepts:** five film concepts; "One day" was picked.
-- **Iterations:** nine versions, the first ones rejected outright. The log quotes the feedback that taught each rule.
+- **Iterations:** nine versions, the first ones rejected outright, then the December re-cuts. The log quotes the feedback that taught each rule.
 - **Delivery:** the final 83 s film in 16:9, 4:5 and 9:16.
 - **Teaser:** a study of 25 teasers, then 10–12 s cuts in English and Vietnamese.
 

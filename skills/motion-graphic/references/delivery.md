@@ -10,6 +10,8 @@ Deliver the formats the brief and the branch need. For social, build one film co
 | 4:5 | 1080×1350 | X and Threads feeds, Instagram feed |
 | 9:16 | 1080×1920 | TikTok, Instagram Reels, YouTube Shorts, Stories |
 
+Agree the list of ratios before the storyboard. X and YouTube often need 16:9 even when the film was designed in 4:5, and a ratio added later needs its own framing pass (`recuts.md`).
+
 60 fps for UI films: scrolling and typing look smoother. Live-action presenter films deliver at the frame rate they were shot at.
 
 **Store previews are a separate deliverable,** not a social cut resized. Apple takes 15–30 s at most 30 fps, at fixed sizes per device class; Google Play takes a YouTube link and autoplays only the first 30 s, muted. The specs, content rules and the validation checklist are in `branches.md`.
@@ -45,6 +47,7 @@ ffmpeg -hide_banner -i film.mp4 -vn -af ebur128=peak=true -f null - 2>&1 | tail 
 - The video stream's duration equals the approved timeline (the composition's length), and the audio is not shorter: a mix shorter than the picture must never cut the film's last seconds.
 - Integrated loudness and true peak meet the target in `sound.md`.
 - Sample 4–6 frames from the final file (not the stills) and look at them.
+- Every ratio of one edit runs on the same timing: `python3 $SKILL/scripts/delivery/compare_cuts.py approved.mp4 new.mp4 --starts <scene starts>`. It exits 1 if a scene slips.
 
 Partial re-renders save hours: render only the changed frame range (`--frames=a-b`), then stream-copy the untouched head and concatenate.
 
