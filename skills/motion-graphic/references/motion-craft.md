@@ -105,5 +105,6 @@ From the measured mix: most designed transitions run 0.3–0.7 s, and about a fi
 
 - **Pace lives in the content.** Typing speed, word reveals and holds decide whether a film feels rushed. One revision smoothed every camera move and left the typing alone; the owner saw no difference.
 - If a section drags, cut holds and speed up waits; never speed up the hero interaction past legibility.
+- To borrow a reference film's pace, measure it first: `pacing.md`.
 - To re-time an existing film, see `recuts.md`.
 - "Don't worry about duration" early on: build long, then trim. The worked film ended at 83 s; the teaser at 10.6–12.4 s.

@@ -11,7 +11,7 @@ Load this when the film already exists and something about it has to change. In 
 
 ## Changing the pace
 
-`motion-craft.md`, Pace, says what should be quick and what should hold. To change it without rebuilding scenes:
+`motion-craft.md`, Pace, says what should be quick and what should hold, and `pacing.md` how to match a reference. To change it without rebuilding scenes:
 
 - Give each scene a table of pairs, `[new second, original second]`, and read the scene's clock through it: `s = interpolate(elapsed, newTimes, originalTimes)`. Every reveal, camera key and tap that is driven by `s` moves together.
 - Run the sound cues through the same table, so clicks stay on their taps. Then re-mix; never stretch the finished mix, because that drags the music.

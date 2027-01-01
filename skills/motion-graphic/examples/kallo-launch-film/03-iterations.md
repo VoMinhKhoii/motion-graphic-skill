@@ -334,7 +334,9 @@ The October film was signed off. These rounds changed its look at night, its spe
 
 ### 83 s to 120 s, then 113 s (15–17 December)
 
-**Changed:** everything slowed down, and the app screens were captured again. Along the way the opening morph and the delete-and-retype beat were lost, so the next version went back to the original animation and restored them.
+**Reference:** the owner asked to check how Grok Bot's demo videos type and stop, then to adapt their speed. Across ten of them a demo is still 55% of the time and rests 24 times a minute.
+
+**Changed:** everything slowed down to that rhythm (56%, 22 a minute), and the app screens were captured again. Along the way the opening morph and the delete-and-retype beat were lost, so the next version went back to the original animation and restored them.
 
 **Owner:**
 > We are just like editing the UX, how it feels, how it transition and the movement. Not not like a complete revamp.
@@ -345,7 +347,7 @@ The long typed meal now "looks a bit boring there", and the UI was still not the
 
 **Owner**, on the Vietnamese cut: picking the four friends should run "at a very fast pace, which still the user still can catch", because the sequence had become "so boring and lengthy".
 
-**Changed:** friend picks went from 2.5 s to under 1 s, the pizza scene from 15.5 s to 9.5 s, the desktop demo from 15.8 s to 12 s, the long typed meal to 4.25 s. Results kept their holds and the smooth camera stayed. The clicks were rebuilt on the new taps, and the fixes were applied to both languages and both ratios.
+**Changed:** friend picks went from 2.5 s to under 1 s, the pizza scene from 15.5 s to 9.5 s, the desktop demo from 15.8 s to 12 s, the long typed meal to 4.25 s. Results kept their holds and the smooth camera stayed. The film now rests 14 times a minute. Measured later, that is how often Grok Bot's own 79 s launch film rests, a closer match in kind and length than its demos (`references/pacing.md`). The clicks were rebuilt on the new taps, and the fixes were applied to both languages and both ratios.
 
 **Owner**, on the two Vietnamese ratios: "both version is good". The English cut then took the same pacing.
 
@@ -384,3 +386,4 @@ Each lesson is tied to the round that taught it.
 25. **A re-cut starts from a list of approved beats.** December. Two favourite moments disappeared because nobody had written them down.
 26. **Check the app version first.** December. Three renders went out with screens the product no longer had.
 27. **A new ratio is a new framing job on the same timing.** 16:9. Look at every scene in stills, then prove the timing with a comparison.
+28. **Take the pace from a film of the same kind.** December. One company's feature demos and its launch film keep different time. The cut started from the demos and ended up near the launch film.

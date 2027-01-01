@@ -102,7 +102,7 @@ Then replace the starter's placeholder name and palette in `film/engine/src/film
 
 ## Step 5 · Distil and show the owner (gate)
 
-`references/distilling.md`. Technique cards, directions, an overview, and N rules for this film's length, each traced to a number. Show it as a board. **Gate: the owner has seen it and reacted.** Never claim a film resembles an account you haven't watched.
+`references/distilling.md`. Technique cards, directions, an overview, and N rules for this film's length, each traced to a number. Name the film the pace comes from and its numbers (`references/pacing.md`; 121 films are already measured in `$SKILL/library/pacing.csv`). Show it as a board. **Gate: the owner has seen it and reacted.** Never claim a film resembles an account you haven't watched.
 
 ## Step 6 · Ask what to demo
 
@@ -177,7 +177,7 @@ These came from one owner's feedback on one high-fidelity film. Start from them;
 ## Tooling
 
 - `$SKILL/templates/remotion-starter/`: the engine (spring camera, segment-cut recordings, device presets `iphone`, `android` and `browser`, pointer, cut-outs, typing, worlds, safe band, end card, render scripts) and four recipes from the worked example: container morph, feed docking, scanner composite, tile burst (compositions `Recipes-169`, `Recipes-45`, `Recipes-916`). Copy it to `film/engine/`. API: `references/engine.md`.
-- `$SKILL/scripts/research/`: discovery, download, per-film analysis, the corpus pipeline and report, strips.
+- `$SKILL/scripts/research/`: discovery, download, per-film analysis, the corpus pipeline and report, strips, and `pace_profile.py`, which sets a cut's rhythm beside its references.
 - `$SKILL/scripts/capture/`: iOS Simulator (`ios_sim_record.py`) and Android (`android_record.py`, untested on a live emulator) recording with timestamped actions, letter-level and keyboard-layout typing, web screencast, VFR to CFR, a stall finder.
 - `$SKILL/scripts/sound/`: the SFX catalogue and fetch notes, and a cue-sheet mixer with music-hit alignment and a loudness target.
 - `$SKILL/scripts/delivery/`: `compare_cuts.py`, which checks that two exports of one edit run on the same timing.

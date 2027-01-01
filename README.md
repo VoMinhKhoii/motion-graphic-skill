@@ -42,6 +42,7 @@ skills/motion-graphic/
     quality-bar.md         the reference film and the two checklists every version must pass
     capture.md             recording the real product (iOS Simulator, Android, web, your own footage)
     motion-craft.md        camera, pointer, typing, text, transitions, composition, pace
+    pacing.md              copying the pace of a reference film, measured
     engine.md              the Remotion engine's API and pitfalls
     sound.md               SFX vocabulary, picking music, syncing hits to picture, loudness
     delivery.md            formats, safe zones, masters, checks, sharing
@@ -52,6 +53,7 @@ skills/motion-graphic/
     launch-films.csv       125 launch films (OpenAI, Claude, xAI, Manus)
     google-films.csv       38 Google films, motion vocabulary
     teasers.csv            25 pre-launch teasers
+    pacing.csv             121 launch films and feature demos, timed
     channels/              20 scanned YouTube channels, likely launch films flagged
     accounts.md            style → accounts to study, and how thin each style is
     baselines.md           corpus numbers to compare your film against
