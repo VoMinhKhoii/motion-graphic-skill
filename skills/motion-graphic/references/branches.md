@@ -24,9 +24,10 @@ Every branch needs one proof moment. Pick the kind that fits the product:
 
 Show one thing a person can now do. Half of the 85 measured demos run 17–37 s; the worked example's four run 9–19 s.
 
-- **Research:** Quick. Take one lead film of kind `feature demo` from `library/pacing.csv` and fill the direction sheet from it (`direction.md`).
+- **Research:** Quick. Take one lead film of kind `feature demo` from `library/pacing.csv`, one that shows its product, and fill the direction sheet from it (`direction.md`). If one fits, skip the new-film quota.
 - **Instead of concepts (skip Step 7),** ask the owner for two things: the one task, and the one example that runs through it. The story is the task: where it starts, the action, the result.
-- **Storyboard:** 6–12 stills, signed off as usual.
+- **Storyboard:** 6–12 stills, signed off as usual. Use screenshots of the real product; recording starts after sign-off. A feature that people share needs a second account.
+- **Text:** none is fine. If there is a line, give it its own card near the end, where Grok Bot's demos put theirs, never over the product.
 
 Rules, from those four films and ten Grok Bot demos:
 1. Keep the same dish, number or name on screen from the first frame to the last.

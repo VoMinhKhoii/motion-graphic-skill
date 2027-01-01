@@ -57,6 +57,8 @@ Rough sizes: a 30 s reference film is 5–20 MB at 1080p; a ProRes 4444 master a
 
 ## Step 1 · Kind, taste and scope (ask; one question set)
 
+**If the message already holds a direction sheet** (parts with films or card codes), load `references/direction.md` now and follow "When the owner pastes a sheet". It replaces most of these questions. Run Step 0 quietly and report only what blocks the film.
+
 `references/intake.md` §1–2. Ask:
 1. **What are we making?** Launch film (30–90 s), feature demo (10–40 s), social cut (15–30 s), teaser (6–15 s), App Store / Google Play preview, ad.
 2. **Which style?** The first option is always "our own look". Then the menu in `references/intake.md`: high-fidelity product film, playful or character-led, editorial or typographic, metaphor or object, cinematic or material, honest screen recording. Hybrids are fine.
