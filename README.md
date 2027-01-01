@@ -17,7 +17,7 @@ Type `/motion-graphic` (or ask for a launch video). Then:
 1. **You pick** what you are making (launch film, teaser, social cut, App Store / Google Play preview…), the style, and how much research to do (Quick, Standard or Full). The default style is your product's own look; the menu runs from high-fidelity product film to playful character-led. Your answers pick a production branch: motion design, character-led, presenter or founder video, hybrid, or store preview.
 2. **It reads your codebase and runs your product:** brand assets, design system, flows, the moments worth showing. If your brand is missing pieces or web and mobile disagree, it proposes a small film system for you to approve.
 3. **It finds reference films in your style** on X, Threads, YouTube, TikTok and the web (whatever your machine and logins allow), downloads them, and measures them automatically: cuts, transitions and their lengths, camera behaviour, text cards, where the seconds go. You get a browsable board of techniques and directions.
-4. **You pick** the features to demo and what counts as proof.
+4. **You mix the direction.** Keep or drop films, then say which one each part comes from: pace, look, opening, words, product shots, transitions, sound, ending. Every part starts filled in, and you can leave any of them to the agent. Then you pick the features to demo and what counts as proof.
 5. **It pitches 3–5 film concepts,** each with a story spine and an owned motif, from on-brand to brave. You pick one.
 6. **It storyboards every frame** from your real product. You sign off before the full film renders.
 7. **It records your real app** (iOS, Android, web or desktop), builds the film in Remotion, designs the sound, syncs your music, and delivers the formats you need.
@@ -37,6 +37,7 @@ skills/motion-graphic/
     reference-research.md  research scope, building a corpus you have actually watched
     measuring.md           where the seconds go, transition mix, camera, type, sound
     distilling.md          technique cards → directions; private boards
+    direction.md           the direction sheet: the owner picks a source for each part
     concepts.md            film ideas with a story spine and an owned motif; on-system → stretch → wildcard
     storyboard.md          real frames, sign-off before the full render
     quality-bar.md         the reference film and the two checklists every version must pass

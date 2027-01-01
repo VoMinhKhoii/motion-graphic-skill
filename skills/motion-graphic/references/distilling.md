@@ -80,6 +80,8 @@ A visual board with the frames, never a markdown wall: local HTML files in `film
 
 ## 5. From directions to concepts
 
+First let the owner decide what goes into the direction, part by part: `direction.md`.
+
 Wire 3–5 concept films from the collection. Each concept is a complete film:
 - the story in two sentences;
 - what it proves;

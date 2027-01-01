@@ -58,7 +58,7 @@ Rough sizes: a 30 s reference film is 5–20 MB at 1080p; a ProRes 4444 master a
 ## Step 1 · Kind, taste and scope (ask; one question set)
 
 `references/intake.md` §1–2. Ask:
-1. **What are we making?** Launch film (30–90 s), social cut (15–30 s), teaser (6–15 s), feature drop, App Store / Google Play preview, ad.
+1. **What are we making?** Launch film (30–90 s), feature demo (10–40 s), social cut (15–30 s), teaser (6–15 s), App Store / Google Play preview, ad.
 2. **Which style?** The first option is always "our own look". Then the menu in `references/intake.md`: high-fidelity product film, playful or character-led, editorial or typographic, metaphor or object, cinematic or material, honest screen recording. Hybrids are fine.
 3. **Accounts or films you admire** (links welcome), and any you do not want to resemble.
 4. **Where it will be posted** and **when**; **which platforms the product runs on** (iOS, Android, web, desktop).
@@ -69,6 +69,7 @@ Write the answers into `film/brief.md`.
 
 **Then route.** Pick the production branch and the platform route with `references/branches.md`, and record both in `film/STATUS.md`:
 - **Motion design / product film:** this runbook as written.
+- **Feature demo:** the short route in `branches.md`: one lead film, one task, no concept pitch.
 - **Character-led / playful**, **presenter / founder / UGC**, **hybrid**, **voiceover:** the branch plan adds or replaces steps.
 - **App Store / Google Play preview:** fixed specs and content rules; check them before the storyboard.
 - **Teaser:** load `references/teaser.md` now, not after delivery.
@@ -102,7 +103,7 @@ Then replace the starter's placeholder name and palette in `film/engine/src/film
 
 ## Step 5 · Distil and show the owner (gate)
 
-`references/distilling.md`. Technique cards, directions, an overview, and N rules for this film's length, each traced to a number. Name the film the pace comes from and its numbers (`references/pacing.md`; 121 films are already measured in `$SKILL/library/pacing.csv`). Show it as a board. **Gate: the owner has seen it and reacted.** Never claim a film resembles an account you haven't watched.
+`references/distilling.md`. Technique cards, directions, an overview, and N rules for this film's length, each traced to a number. Name the film the pace comes from and its numbers (`references/pacing.md`; 121 films are already measured in `$SKILL/library/pacing.csv`). Show it as a board. Then let the owner mix: `references/direction.md` splits a direction into eight parts (pace, look, opening, words, product shots, transitions, sound, ending), fills each from the films they kept, and lets them change any one. **Gate: the owner has confirmed the direction sheet** (`film/direction.md`). Never claim a film resembles an account you haven't watched.
 
 ## Step 6 · Ask what to demo
 
@@ -110,7 +111,7 @@ Propose the candidate moments from Step 2, ranked by what the research says land
 
 ## Step 7 · Pitch film concepts, not feature tours (gate)
 
-`references/concepts.md`. The default is the owner's own design system. Pitch 3–5 complete concepts across three labelled slots: **on-system** (1–2, one recommended), **stretch** (1–2), **wildcard** (0–1). Each has a story spine, an owned motif, a hook, a proof moment, platform coverage, an ending, the cards it uses, the imagery it needs and the effort. **Gate: the owner picks one (or a hybrid).**
+`references/concepts.md`. Every concept follows the direction sheet and names any part it changes. The default is the owner's own design system. Pitch 3–5 complete concepts across three labelled slots: **on-system** (1–2, one recommended), **stretch** (1–2), **wildcard** (0–1). Each has a story spine, an owned motif, a hook, a proof moment, platform coverage, an ending, the cards it uses, the imagery it needs and the effort. **Gate: the owner picks one (or a hybrid).**
 
 ## Step 8 · Storyboard every frame (gate)
 

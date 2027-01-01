@@ -10,6 +10,7 @@ Pick the branch right after the taste interview (Step 1). The branch decides wha
 | (d) Hybrid | Two of the above, for example a founder intro into a product film | Each part follows its own branch; plan the hand-over shot |
 | Voiceover (add-on) | Any branch, when the owner asks for narration | A script timed to picture, recording or TTS, captions |
 | Store preview | App Store or Google Play listing video | Fixed specs and content rules (below); no social formats |
+| Feature demo | One thing a person can now do | One lead film, one task, no concept pitch, a short storyboard (below) |
 
 ## Proof is not always a number
 
@@ -18,6 +19,22 @@ Every branch needs one proof moment. Pick the kind that fits the product:
 - **a before and after** of the same task;
 - **a workflow completed**: start to done, in real time or honestly sped up with a visible clock;
 - **a customer outcome**: a real customer's words or result, with their written permission.
+
+## Feature demo
+
+Show one thing a person can now do. Half of the 85 measured demos run 17–37 s; the worked example's four run 9–19 s.
+
+- **Research:** Quick. Take one lead film of kind `feature demo` from `library/pacing.csv` and fill the direction sheet from it (`direction.md`).
+- **Instead of concepts (skip Step 7),** ask the owner for two things: the one task, and the one example that runs through it. The story is the task: where it starts, the action, the result.
+- **Storyboard:** 6–12 stills, signed off as usual.
+
+Rules, from those four films and ten Grok Bot demos:
+1. Keep the same dish, number or name on screen from the first frame to the last.
+2. Start inside the product, without a title card.
+3. Give the largest shot to the control people don't know yet.
+4. Zoom on the few taps that matter. Constant camera movement was dizzying, and a fixed shot of the whole phone was dull.
+5. Stop on the number for about a second before anything else moves.
+6. End on the saved result, then the wordmark.
 
 ## (b) Character-led / playful
 

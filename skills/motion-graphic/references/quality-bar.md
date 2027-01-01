@@ -70,7 +70,7 @@ Run both on every version before sending. Each item is checkable.
 
 Write it in `film/brief.md` after the concept is picked, and get it confirmed with the storyboard. Build each item from one of four sources, and name the source:
 - **the brief:** pace, people, voiceover, captions, platforms;
-- **the chosen direction's rules** (`distilling.md`), with their numbers;
+- **the direction sheet** (`direction.md`), one line per part, with its number;
 - **the research medians** for this style (`measuring.md`): demo, text and logo shares, cut rate, text-card hold;
 - **the owner's explicit asks** from each review round.
 

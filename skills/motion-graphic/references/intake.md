@@ -31,7 +31,7 @@ The answers pick a production branch: motion design, character-led, presenter or
 
 ## 2. The job of the film
 
-- **Kind:** launch film (30–90 s), social cut (15–30 s), teaser (6–15 s), feature drop, App Store / Google Play preview (fixed specs and content rules: `branches.md`), ad.
+- **Kind:** launch film (30–90 s), feature demo (10–40 s), social cut (15–30 s), teaser (6–15 s), App Store / Google Play preview (fixed specs and content rules: `branches.md`), ad.
 - **Platforms and aspect ratios:**
   - X and Threads: 4:5 or 16:9.
   - TikTok, Reels, Shorts: 9:16, with safe zones.

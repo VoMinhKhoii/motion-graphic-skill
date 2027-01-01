@@ -8,7 +8,7 @@ Agree the scope in Step 1, before any download. Every quota in this file scales 
 
 | Scope | New films | Watched closely | Time | Disk (30 s films) | Fits |
 |---|---|---|---|---|---|
-| Quick | library + 10–20 | 5–8 | 1–2 h | 0.05–0.4 GB | a teaser, a feature drop, a style the library already covers |
+| Quick | library + 10–20 | 5–8 | 1–2 h | 0.05–0.4 GB | a teaser, a feature demo, a style the library already covers |
 | Standard | 30–60 | 10–15 | half a day | 0.15–1.2 GB | most launch films |
 | Full | 60–150 | 15–30 | 1–2 days | 0.3–3 GB | a flagship launch; the worked example (125 films) |
 
