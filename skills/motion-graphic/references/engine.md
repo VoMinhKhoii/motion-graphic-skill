@@ -127,7 +127,8 @@ at 60 fps). What shipped in Kallo:
 - Phone, English teaser: 52.4 s of raw take squeezed into 3.0 s (17.5x). The raw take was slow because every
   `idb ui text` call is a separate process, so letters arrived far apart; on screen it still reads as typing.
 
-Aim for 20 to 35 letters/s, the range that shipped. Faster was not tested; past 60 letters skip in pairs. The template's sample
+Aim for 20 to 30 letters/s when the viewer should read the sentence. A 122-letter meal at 41 letters/s was later
+called too fast; the final cut runs it at 29 (`motion-craft.md`, Typing). Past 60, letters skip in pairs. The template's sample
 types one letter per 0.12 s and plays it at 2x: 16.7 letters/s.
 
 ## Patches (`Patch` in `clips.tsx`)

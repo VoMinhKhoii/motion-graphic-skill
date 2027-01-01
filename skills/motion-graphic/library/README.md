@@ -25,6 +25,7 @@ It is strongest on high-fidelity AI-lab launch films (OpenAI, Claude, xAI, Manus
 | `launch-films.csv` / `.json` | 125 | Launch films from OpenAI, Claude, xAI and Manus on X: link, title, date, length, views, style tags, kept or excluded under "motion design only" and why, direction, technique-card codes, and the watched-pass transition log where one exists. |
 | `google-films.csv` / `.json` | 38 | Google films from X, used as motion vocabulary only. 8 were watched second by second. |
 | `teasers.csv` / `.json` | 25 | Pre-launch teasers from YouTube and X: length, cuts, views, reveal-ladder rung. |
+| `pacing.csv` | 121 | Launch films and feature demos timed on 1 January 2027: length, stillness, rests a minute, longest run, pacing group. Adds Grok Bot, Linear, Arc, Apple and Google Photos demos to the films above. Teasers, stings and looping posters are left out. |
 | `channels/` | 15 CSVs | Candidate lists from 20 YouTube channel scans, with likely launch and teaser films flagged. See `channels/README.md`. |
 | `accounts.md` | | Style to accounts, with each account's measured medians. |
 | `baselines.md` | | Corpus numbers to compare against: lengths, where the seconds go, the 298-transition mix, teaser timing. |

@@ -42,6 +42,7 @@ From the owner, on 30 September 2026:
 | 2 Oct | v9 storyboard, three passes, then the render. | Signed off. |
 | 5–6 Oct | v9b–v9d: letter-level typing, a sharp 60 fps web capture, the owner's music, the credit line removed. A 9:16 cut. | Final film. |
 | 6–7 Oct | Teaser study (25 teasers, a reveal ladder), the owner's own flow, English and Vietnamese cuts. | Final teasers. |
+| 10–30 Dec | Re-cuts: evening scenes in dark mode, the current app, new pacing (120, 113, then 95 s), Vietnamese, 16:9. | 95 s in English, 99 s in Vietnamese. |
 
 The final film, scene by scene (83.1 s):
 

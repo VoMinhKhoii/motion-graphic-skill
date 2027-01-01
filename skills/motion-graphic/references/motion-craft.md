@@ -19,6 +19,7 @@ These are the craft decisions that separated "a screen recording with effects" f
 - **Zoom on the click that matters:**
   - Punch in tight (k 0.8–1.2) on the control the story is about (Save, Share, the split bar), then back out.
   - Don't ping-pong on every tap. One busy version had 14 camera keys in 9 s and was "moving around too much".
+  - Don't lock the camera either. Four short feature demos went from constant movement ("traumatize me with headaches") to a fixed shot of the phone ("now its just the phone the whole time?"). What passed was a zoom on the few interactions that matter, with still time to read each result.
 - **Ride the pointer:**
   - On long moves (a drag, typing) the camera follows the pointer or the caret, keeping it just right of centre.
   - It lands tight on the control before the press.
@@ -35,7 +36,17 @@ These are the craft decisions that separated "a screen recording with effects" f
 
 ## Typing
 
-- Letter by letter. Sped-up recordings stay letter-level as long as about one new letter lands per output frame. At 60 fps that is roughly 50–60 characters per second of film, so a 190-character sentence fits in about 3 s.
+- Letter by letter. Sped-up recordings stay letter-level as long as about one new letter lands per output frame. At 60 fps that is a ceiling of 50–60 characters per second.
+- That ceiling is about looking typed. Reading is slower. If the viewer has to read the sentence, aim for 23–30 characters per second and hold about 0.5 s before Send. The same 122-character meal went through four versions:
+
+  | Typed in | Characters/s | Owner |
+  |---|---|---|
+  | 3.0 s | 41 | "the speed of text appearing incrementally still fast?" |
+  | 6.7 s | 18 | "it looks a bit boring there" |
+  | 5.35 s | 23 | passed, then tightened with the whole film |
+  | 4.25 s | 29 | final cut |
+
+  A short line can go slower: 26 characters at 17 per second was never questioned.
 - Fresh letters may land in an accent colour and settle to ink (a type-on card), but in the product's own input, leave the product's styling alone.
 - Default from the worked example: the status line after Send shows at most two words ("Connecting…", "Calculating…"). Cut past the rest, in every run shown. If the brief wants to show real speed, keep the wait honest instead and show a clock.
 
@@ -83,5 +94,17 @@ From the measured mix: most designed transitions run 0.3–0.7 s, and about a fi
 ## Pace
 
 - Fast but readable: something changes every 2–3 s.
+- **Give each kind of moment its own speed.** The 83 s film felt rushed, a 120 s version with everything slowed felt boring, and the final cut is 95 s. It kept the smooth camera and changed which moments were quick:
+
+  | Moment | Speed | In the final cut |
+  |---|---|---|
+  | Repeating something the viewer has understood (picking friends, switching tabs) | quick | four friends in 1 s, down from 2.5 s |
+  | Getting somewhere (opening a sheet, saving) | quick | the whole pizza split 15.5 s → 9.5 s |
+  | Text the viewer must read | medium | 23–30 characters/s |
+  | The result, the changed number, the comparison | hold | 1.3 s between the end of the portion drag and the Share tap |
+
+- **Pace lives in the content.** Typing speed, word reveals and holds decide whether a film feels rushed. One revision smoothed every camera move and left the typing alone; the owner saw no difference.
 - If a section drags, cut holds and speed up waits; never speed up the hero interaction past legibility.
+- To borrow a reference film's pace, measure it first: `pacing.md`.
+- To re-time an existing film, see `recuts.md`.
 - "Don't worry about duration" early on: build long, then trim. The worked film ended at 83 s; the teaser at 10.6–12.4 s.

@@ -18,7 +18,8 @@ What each script samples, as the code does it:
 
 | Measure | Script | Sampling |
 |---|---|---|
-| Cuts | `analyze_video.py` | ffmpeg scene score on every decoded frame, cut when above `--thresh` (0.3 suits UI films, 0.4 live action); cuts a minute and median shot in `stats.json` |
+| Cuts | `analyze_video.py` | ffmpeg scene score on every decoded frame, cut when above `--thresh` (0.3 suits UI films, 0.4 live action); cuts a minute and median shot in `stats.json`. At 0.3 it only sees cuts where most of the picture changes: on 29 hand-logged films it found 27 of 82 cuts, so cuts between two similar UI screens need the watched pass |
+| Rests | `pace_profile.py` | 30 fps at about 130,000 pixels; still when under 0.5% of pixels change; rests of 0.5 s or more, the longest run without one (`pacing.md`) |
 | Contact sheet | `analyze_video.py` | `--n` frames (default 24), evenly spaced, each stamped with its time |
 | Motion energy | `analyze_video.py` | luma change between frames 0.1 s apart (10 fps), averaged per second. It separates "camera still, motion inside the frame" from "camera moving" |
 | Loudness | `analyze_video.py` | RMS every 0.25 s, plus integrated LUFS (ffmpeg `ebur128`) and a spectrogram |

@@ -1,6 +1,6 @@
 ---
 name: motion-graphic
-description: Make a launch video, teaser, feature film, social cut or App Store / Google Play preview for a software product (SaaS, mobile, web or desktop app) at in-house motion-team quality. Sets up a film workspace and checks the machine; interviews the user on kind, style and research budget; routes to a production branch (motion design, character-led, presenter or UGC, hybrid, store preview); digs the codebase and the brand; discovers and downloads reference films in that style; measures them automatically (cuts, transitions, camera, text cards, where the seconds go); distils technique cards and directions; pitches film concepts with a story spine; storyboards for sign-off; records the REAL product UI; builds it in Remotion; designs sound and syncs music; delivers every format the brief needs. Use for "launch video", "product film", "promo", "teaser", "app preview", "make a video like OpenAI/Apple/Linear/Duolingo", "video for X/Threads/TikTok/Reels/Shorts", or to iterate on one.
+description: Make a launch video, feature demo, teaser, social cut or App Store / Google Play preview for a software product (SaaS, mobile, web or desktop app) at in-house motion-team quality. Sets up a film workspace and checks the machine; interviews the user on kind, style and research budget; routes to a production branch (motion design, character-led, presenter or UGC, hybrid, store preview); digs the codebase and the brand; discovers and downloads reference films in that style; measures them (pace, cuts, transitions, text, where the seconds go); distils techniques and lets the user mix them into a direction; pitches film concepts with a story spine; storyboards for sign-off; records the REAL product UI; builds it in Remotion; designs sound and syncs music; delivers every format the brief needs. Use for "launch video", "feature demo", "demo video", "product film", "promo", "teaser", "app preview", "make a video like OpenAI/Apple/Linear/Duolingo", "video for X/Threads/TikTok/Reels/Shorts", or to iterate on one.
 ---
 
 # /motion-graphic: launch films for software products
@@ -57,8 +57,10 @@ Rough sizes: a 30 s reference film is 5–20 MB at 1080p; a ProRes 4444 master a
 
 ## Step 1 · Kind, taste and scope (ask; one question set)
 
+**If the message already holds a direction sheet** (parts with films or card codes), load `references/direction.md` now and follow "When the owner pastes a sheet". It replaces most of these questions. Run Step 0 quietly and report only what blocks the film.
+
 `references/intake.md` §1–2. Ask:
-1. **What are we making?** Launch film (30–90 s), social cut (15–30 s), teaser (6–15 s), feature drop, App Store / Google Play preview, ad.
+1. **What are we making?** Launch film (30–90 s), feature demo (10–40 s), social cut (15–30 s), teaser (6–15 s), App Store / Google Play preview, ad.
 2. **Which style?** The first option is always "our own look". Then the menu in `references/intake.md`: high-fidelity product film, playful or character-led, editorial or typographic, metaphor or object, cinematic or material, honest screen recording. Hybrids are fine.
 3. **Accounts or films you admire** (links welcome), and any you do not want to resemble.
 4. **Where it will be posted** and **when**; **which platforms the product runs on** (iOS, Android, web, desktop).
@@ -69,6 +71,7 @@ Write the answers into `film/brief.md`.
 
 **Then route.** Pick the production branch and the platform route with `references/branches.md`, and record both in `film/STATUS.md`:
 - **Motion design / product film:** this runbook as written.
+- **Feature demo:** the short route in `branches.md`: one lead film, one task, no concept pitch.
 - **Character-led / playful**, **presenter / founder / UGC**, **hybrid**, **voiceover:** the branch plan adds or replaces steps.
 - **App Store / Google Play preview:** fixed specs and content rules; check them before the storyboard.
 - **Teaser:** load `references/teaser.md` now, not after delivery.
@@ -102,7 +105,7 @@ Then replace the starter's placeholder name and palette in `film/engine/src/film
 
 ## Step 5 · Distil and show the owner (gate)
 
-`references/distilling.md`. Technique cards, directions, an overview, and N rules for this film's length, each traced to a number. Show it as a board. **Gate: the owner has seen it and reacted.** Never claim a film resembles an account you haven't watched.
+`references/distilling.md`. Technique cards, directions, an overview, and N rules for this film's length, each traced to a number. Name the film the pace comes from and its numbers (`references/pacing.md`; 121 films are already measured in `$SKILL/library/pacing.csv`). Show it as a board. Then let the owner mix: `references/direction.md` splits a direction into eight parts (pace, look, opening, words, product shots, transitions, sound, ending), fills each from the films they kept, and lets them change any one. **Gate: the owner has confirmed the direction sheet** (`film/direction.md`). Never claim a film resembles an account you haven't watched.
 
 ## Step 6 · Ask what to demo
 
@@ -110,7 +113,7 @@ Propose the candidate moments from Step 2, ranked by what the research says land
 
 ## Step 7 · Pitch film concepts, not feature tours (gate)
 
-`references/concepts.md`. The default is the owner's own design system. Pitch 3–5 complete concepts across three labelled slots: **on-system** (1–2, one recommended), **stretch** (1–2), **wildcard** (0–1). Each has a story spine, an owned motif, a hook, a proof moment, platform coverage, an ending, the cards it uses, the imagery it needs and the effort. **Gate: the owner picks one (or a hybrid).**
+`references/concepts.md`. Every concept follows the direction sheet and names any part it changes. The default is the owner's own design system. Pitch 3–5 complete concepts across three labelled slots: **on-system** (1–2, one recommended), **stretch** (1–2), **wildcard** (0–1). Each has a story spine, an owned motif, a hook, a proof moment, platform coverage, an ending, the cards it uses, the imagery it needs and the effort. **Gate: the owner picks one (or a hybrid).**
 
 ## Step 8 · Storyboard every frame (gate)
 
@@ -133,6 +136,8 @@ Stills, sketches and short test clips are fine before sign-off. **Gate: no full 
 ## Step 12 · Deliver and review
 
 `references/delivery.md` and `references/review-loop.md`: the formats the brief and branch need, a master plus light copies; probe every file, check its duration against the approved timeline, sample its frames; parse feedback into numbered asks and close each one; storyboard again before the next render.
+
+**Changing a finished film** (new pacing, another ratio or language, a newer app): load `references/recuts.md` first. It protects what was approved.
 
 ---
 
@@ -157,6 +162,7 @@ These came from one owner's feedback on one high-fidelity film. Start from them;
 | Default | Where it came from | Override when |
 |---|---|---|
 | Calm camera: move, then hold; at most one move per 1–2 s | "too fast and moving around too much" | a kinetic style whose references measure faster |
+| Repeated taps quick, readable typing, still results | an 83 s cut felt rushed and an evenly slowed 120 s one "a bit boring"; the final cut is 95 s | the references measure one even rhythm |
 | Zoom only on the click that matters | "you can zoom at the button we are clicking" | the crop follows a speaker or cursor throughout (presenter, screen recording) |
 | About two-thirds of a phone while demoing | "take like 2/3 of the phone, not just 1/2" | store previews (native full screen), browser or desktop products, a deliberate whole-device beat |
 | Text cards 1–2 lines, alone on their ground | "stricking and clearly visible text, 1-2 lines" | editorial films where type carries the story |
@@ -174,9 +180,10 @@ These came from one owner's feedback on one high-fidelity film. Start from them;
 ## Tooling
 
 - `$SKILL/templates/remotion-starter/`: the engine (spring camera, segment-cut recordings, device presets `iphone`, `android` and `browser`, pointer, cut-outs, typing, worlds, safe band, end card, render scripts) and four recipes from the worked example: container morph, feed docking, scanner composite, tile burst (compositions `Recipes-169`, `Recipes-45`, `Recipes-916`). Copy it to `film/engine/`. API: `references/engine.md`.
-- `$SKILL/scripts/research/`: discovery, download, per-film analysis, the corpus pipeline and report, strips.
+- `$SKILL/scripts/research/`: discovery, download, per-film analysis, the corpus pipeline and report, strips, and `pace_profile.py`, which sets a cut's rhythm beside its references.
 - `$SKILL/scripts/capture/`: iOS Simulator (`ios_sim_record.py`) and Android (`android_record.py`, untested on a live emulator) recording with timestamped actions, letter-level and keyboard-layout typing, web screencast, VFR to CFR, a stall finder.
 - `$SKILL/scripts/sound/`: the SFX catalogue and fetch notes, and a cue-sheet mixer with music-hit alignment and a loudness target.
+- `$SKILL/scripts/delivery/`: `compare_cuts.py`, which checks that two exports of one edit run on the same timing.
 - `$SKILL/library/`: every film studied for the worked example, with links, style tags, and measurements where they survived; `library/research/` holds the distilled research (findings, technique cards, directions, research boards with frames, the teaser study).
 - `$SKILL/examples/kallo-launch-film/`: the worked example, everything made for Kallo: films, storyboards, iterations with the owner's feedback, cue sheets.
 

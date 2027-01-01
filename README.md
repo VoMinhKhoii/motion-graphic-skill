@@ -17,7 +17,7 @@ Type `/motion-graphic` (or ask for a launch video). Then:
 1. **You pick** what you are making (launch film, teaser, social cut, App Store / Google Play preview…), the style, and how much research to do (Quick, Standard or Full). The default style is your product's own look; the menu runs from high-fidelity product film to playful character-led. Your answers pick a production branch: motion design, character-led, presenter or founder video, hybrid, or store preview.
 2. **It reads your codebase and runs your product:** brand assets, design system, flows, the moments worth showing. If your brand is missing pieces or web and mobile disagree, it proposes a small film system for you to approve.
 3. **It finds reference films in your style** on X, Threads, YouTube, TikTok and the web (whatever your machine and logins allow), downloads them, and measures them automatically: cuts, transitions and their lengths, camera behaviour, text cards, where the seconds go. You get a browsable board of techniques and directions.
-4. **You pick** the features to demo and what counts as proof.
+4. **You mix the direction.** Keep or drop films, then say which one each part comes from: pace, look, opening, words, product shots, transitions, sound, ending. Every part starts filled in, and you can leave any of them to the agent. Then you pick the features to demo and what counts as proof.
 5. **It pitches 3–5 film concepts,** each with a story spine and an owned motif, from on-brand to brave. You pick one.
 6. **It storyboards every frame** from your real product. You sign off before the full film renders.
 7. **It records your real app** (iOS, Android, web or desktop), builds the film in Remotion, designs the sound, syncs your music, and delivers the formats you need.
@@ -37,20 +37,24 @@ skills/motion-graphic/
     reference-research.md  research scope, building a corpus you have actually watched
     measuring.md           where the seconds go, transition mix, camera, type, sound
     distilling.md          technique cards → directions; private boards
+    direction.md           the direction sheet: the owner picks a source for each part
     concepts.md            film ideas with a story spine and an owned motif; on-system → stretch → wildcard
     storyboard.md          real frames, sign-off before the full render
     quality-bar.md         the reference film and the two checklists every version must pass
     capture.md             recording the real product (iOS Simulator, Android, web, your own footage)
     motion-craft.md        camera, pointer, typing, text, transitions, composition, pace
+    pacing.md              copying the pace of a reference film, measured
     engine.md              the Remotion engine's API and pitfalls
     sound.md               SFX vocabulary, picking music, syncing hits to picture, loudness
     delivery.md            formats, safe zones, masters, checks, sharing
     review-loop.md         reading feedback, verifying, iterating
+    recuts.md              changing a finished film: pace, ratios, languages, a newer app
     teaser.md              pre-launch teasers and the reveal ladder
   library/                 every reference we studied: links, measurements, style tags
     launch-films.csv       125 launch films (OpenAI, Claude, xAI, Manus)
     google-films.csv       38 Google films, motion vocabulary
     teasers.csv            25 pre-launch teasers
+    pacing.csv             121 launch films and feature demos, timed
     channels/              20 scanned YouTube channels, likely launch films flagged
     accounts.md            style → accounts to study, and how thin each style is
     baselines.md           corpus numbers to compare your film against
@@ -64,6 +68,7 @@ skills/motion-graphic/
     capture/               iOS Simulator and Android recording, letter-level typing,
                            web screencast, VFR→CFR, a stall finder
     sound/                 SFX catalogue, cue-sheet mixer with music-hit alignment and loudness
+    delivery/              check that two exports of one edit run on the same timing
   templates/remotion-starter/   runnable Remotion project: spring camera, segment-cut
                                 recordings, iphone/android/browser devices, pointer, cut-outs,
                                 typing, worlds, 9:16 safe band, end card, render scripts
@@ -111,7 +116,7 @@ The skill checks these in its first step and works around what is missing.
 `skills/motion-graphic/examples/kallo-launch-film/` follows one real run for Kallo, a text-first nutrition-tracking app on iOS and web:
 - **Research:** 125 launch films from OpenAI, Anthropic, xAI and Manus, 85 kept, 92 technique cards, 10 directions, a 298-transition study. The research is not about Kallo, so it lives in `skills/motion-graphic/library/research/`; the example keeps what was made for Kallo.
 - **Concepts:** five film concepts; "One day" was picked.
-- **Iterations:** nine versions, the first ones rejected outright. The log quotes the feedback that taught each rule.
+- **Iterations:** nine versions, the first ones rejected outright, then the December re-cuts. The log quotes the feedback that taught each rule.
 - **Delivery:** the final 83 s film in 16:9, 4:5 and 9:16.
 - **Teaser:** a study of 25 teasers, then 10–12 s cuts in English and Vietnamese.
 

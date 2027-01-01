@@ -1,4 +1,4 @@
-# Iterations: v1 to v9, the 9:16 cut and the teaser
+# Iterations: v1 to v9, the 9:16 cut, the teaser and the December re-cuts
 
 A chronological log of every round between the brief (30 September 2026) and the final teaser (7 October 2026). For each round: what was shown, what the owner said (quoted as written, typos included, trimmed to the lines about the video), and what changed.
 
@@ -313,6 +313,48 @@ and then supplied a track:
 - **Two status words at most**, the same rule as the film.
 - **The music**, aligned so its drop lands on the Save tap and its hit on the wordmark. See [04-teaser.md](04-teaser.md) and [05-sound.md](05-sound.md).
 
+## 10–30 December: the re-cuts
+
+The October film was signed off. These rounds changed its look at night, its speed, its app version and its formats. The films are not included here.
+
+### The evening in dark mode (10 December)
+
+**Owner:** the evening scenes should not still show the app in light mode.
+
+**Changed:** the pizza split, the micronutrients and the ending were re-recorded with the phone in dark mode and joined to the approved film at 62.5 s (English) and 70.3 s (Vietnamese). The Vietnamese edit was missing from the archive, so its new scenes were timed from the finished video's frames.
+
+### Smoother, but no slower (14–15 December)
+
+**Changed:** camera easing, transitions and word fades. Typing and holds stayed as they were.
+
+**Owner:**
+> hmmm why do I see no difference...
+
+> for ex the speed of text appearing incrementally still fast?
+
+### 83 s to 120 s, then 113 s (15–17 December)
+
+**Reference:** the owner asked to check how Grok Bot's demo videos type and stop, then to adapt their speed. Across ten of them a demo is still 55% of the time and rests 24 times a minute.
+
+**Changed:** everything slowed down to that rhythm (56%, 22 a minute), and the app screens were captured again. Along the way the opening morph and the delete-and-retype beat were lost, so the next version went back to the original animation and restored them.
+
+**Owner:**
+> We are just like editing the UX, how it feels, how it transition and the movement. Not not like a complete revamp.
+
+The long typed meal now "looks a bit boring there", and the UI was still not the current app. Typing went from 6.7 s to 5.35 s, and every mobile screen, then the web app, was captured again from the current code.
+
+### 95 s (17 December)
+
+**Owner**, on the Vietnamese cut: picking the four friends should run "at a very fast pace, which still the user still can catch", because the sequence had become "so boring and lengthy".
+
+**Changed:** friend picks went from 2.5 s to under 1 s, the pizza scene from 15.5 s to 9.5 s, the desktop demo from 15.8 s to 12 s, the long typed meal to 4.25 s. Results kept their holds and the smooth camera stayed. The film now rests 14 times a minute. Measured later, that is how often Grok Bot's own 79 s launch film rests, a closer match in kind and length than its demos (`references/pacing.md`). The clicks were rebuilt on the new taps, and the fixes were applied to both languages and both ratios.
+
+**Owner**, on the two Vietnamese ratios: "both version is good". The English cut then took the same pacing.
+
+### 16:9 (30 December)
+
+The approved cut existed only in 4:5 and 9:16. Five shots needed new framing in 16:9 (see `references/recuts.md`). Two sessions had started the same render, so one stopped. The finished film then felt "a bit fast". Its timing matched the 4:5 to within one frame; the UI was simply about 2.4 times smaller on a phone.
+
 ## Lessons
 
 Each lesson is tied to the round that taught it.
@@ -339,3 +381,9 @@ Each lesson is tied to the round that taught it.
 20. **Lay out tall cuts inside the platforms' safe band.** 9:16. Let the backgrounds bleed; keep text and the action inside y 140–1620.
 21. **Research the teaser genre separately.** Teaser. A teaser is not a short launch film: it shows less, names the product last, and depends on how well known the brand already is.
 22. **Let the owner write the flow when they can see it.** Teaser. The owner's own sequence beat all three proposed directions; the job became executing it precisely.
+23. **Vary the speed.** December. Repeated steps can fly, sentences need reading time and results need stillness. Slowing everything by the same amount fixed "rushed" and caused "boring".
+24. **Change the content's timing when the note is about speed.** December. Smoother easing alone was invisible to the owner.
+25. **A re-cut starts from a list of approved beats.** December. Two favourite moments disappeared because nobody had written them down.
+26. **Check the app version first.** December. Three renders went out with screens the product no longer had.
+27. **A new ratio is a new framing job on the same timing.** 16:9. Look at every scene in stills, then prove the timing with a comparison.
+28. **Take the pace from a film of the same kind.** December. One company's feature demos and its launch film keep different time. The cut started from the demos and ended up near the launch film.
